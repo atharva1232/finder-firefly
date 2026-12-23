@@ -1,6 +1,6 @@
 # Finder Firefly
 
-GIAN IS THE BEST
+*A concept gadget for the 4D Pocket.*
 
 ## The problem
 
